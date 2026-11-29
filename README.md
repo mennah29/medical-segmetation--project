@@ -2,6 +2,8 @@
 
 A browser-based presentation of a CT segmentation evaluation project, with a slide deck, metric visualizations, and recorded demonstrations of 3D segmentation views.
 
+![Heart segmentation visualization from the presentation](./Screenshot%202025-10-02%20042321.png)
+
 ## Project overview
 
 The presentation describes a workflow for reviewing predicted anatomical masks against reference segmentation files. It covers vertebrae, heart, and lung structures; summarizes Dice, IoU, and volumetric similarity; and demonstrates interactive 3D visualization with opacity controls.
